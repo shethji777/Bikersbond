@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141824"/>
+      <stop offset="100%" stop-color="#0B0D13"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E53E3E"/>
+      <stop offset="100%" stop-color="#FF5500"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="16" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bgGrad)"/>
+  
+  <!-- Ambient Spotlight -->
+  <circle cx="400" cy="240" r="200" fill="#E53E3E" opacity="0.14" filter="url(#glow)"/>
+  
+  <!-- Subtle Grid lines -->
+  <line x1="50" y1="390" x2="750" y2="390" stroke="#1F2433" stroke-width="2"/>
+  <line x1="0" y1="410" x2="800" y2="410" stroke="#E53E3E" stroke-width="1.5" opacity="0.5"/>
+
+  <!-- Motorcycle Illustration -->
+  <g transform="translate(130, 100)">
+    <!-- Rear Wheel -->
+    <circle cx="100" cy="270" r="72" fill="none" stroke="#222838" stroke-width="18"/>
+    <circle cx="100" cy="270" r="56" fill="none" stroke="#E53E3E" stroke-width="2.5" opacity="0.8"/>
+    <circle cx="100" cy="270" r="26" fill="#141822" stroke="#4A5568" stroke-width="4"/>
+    <line x1="100" y1="198" x2="100" y2="342" stroke="#333E52" stroke-width="2"/>
+    <line x1="28" y1="270" x2="172" y2="270" stroke="#333E52" stroke-width="2"/>
+
+    <!-- Front Wheel -->
+    <circle cx="440" cy="270" r="72" fill="none" stroke="#222838" stroke-width="18"/>
+    <circle cx="440" cy="270" r="56" fill="none" stroke="#E53E3E" stroke-width="2.5" opacity="0.8"/>
+    <circle cx="440" cy="270" r="26" fill="#141822" stroke="#4A5568" stroke-width="4"/>
+    <line x1="440" y1="198" x2="440" y2="342" stroke="#333E52" stroke-width="2"/>
+    <line x1="368" y1="270" x2="512" y2="270" stroke="#333E52" stroke-width="2"/>
+
+    <!-- Chassis / Swingarm -->
+    <path d="M 100 270 L 220 250 L 280 180 L 200 180 Z" fill="#1F2433"/>
+    
+    <!-- Engine -->
+    <rect x="210" y="210" width="80" height="65" rx="8" fill="#1A202C" stroke="#4A5568" stroke-width="2"/>
+    <line x1="215" y1="225" x2="285" y2="225" stroke="#718096" stroke-width="3"/>
+    <line x1="215" y1="242" x2="285" y2="242" stroke="#718096" stroke-width="3"/>
+    <line x1="215" y1="259" x2="285" y2="259" stroke="#718096" stroke-width="3"/>
+
+    <!-- Exhaust -->
+    <path d="M 240 275 Q 220 310 140 300 L 75 300" fill="none" stroke="#A0AEC0" stroke-width="8" stroke-linecap="round"/>
+    <rect x="75" y="292" width="75" height="16" rx="4" fill="url(#accentGrad)"/>
+
+    <!-- Fuel Tank & Fairing -->
+    <path d="M 200 180 C 220 120 300 110 350 140 C 380 155 400 175 410 190 L 330 220 L 240 200 Z" fill="url(#accentGrad)" filter="url(#glow)"/>
+
+    <!-- Fork & Handlebars -->
+    <line x1="440" y1="270" x2="360" y2="110" stroke="#CBD5E0" stroke-width="9" stroke-linecap="round"/>
+    <line x1="345" y1="105" x2="385" y2="100" stroke="#E2E8F0" stroke-width="6" stroke-linecap="round"/>
+    <!-- Headlamp -->
+    <polygon points="390,115 425,130 415,145 385,130" fill="#E53E3E" filter="url(#glow)"/>
+
+    <!-- Seat -->
+    <path d="M 140 170 Q 185 185 230 180 L 220 160 Q 170 150 130 140 Z" fill="#11141B"/>
+    <!-- Tail Light -->
+    <polygon points="130,140 118,145 124,152" fill="#EF4444" filter="url(#glow)"/>
+  </g>
+
+  <!-- Model Badge -->
+  <rect x="50" y="40" width="300" height="40" rx="8" fill="#141822" stroke="#E53E3E" stroke-width="1.2" opacity="0.9"/>
+  <text x="65" y="65" font-family="'Outfit', sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" letter-spacing="1.5">
+    Honda • <tspan fill="#E53E3E">H'ness CB350 Legacy</tspan>
+  </text>
+  <text x="50" y="455" font-family="'JetBrains Mono', monospace" font-size="13" fill="#A0AEC0">
+    COLOR: Precious Red Metallic  |  348.36 cc, 4-Stroke SI Engine Air-Cooled
+  </text>
+</svg>
